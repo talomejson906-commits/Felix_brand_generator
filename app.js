@@ -239,7 +239,7 @@ const bank = {
 "The campaign looks as fresh as the drinks themselves.",
 "Felix is such a natural fit for this bright brand."
 ],ends:['Freshness has never looked this good.','A delicious match full of good energy.','Felix makes every moment brighter.','This campaign is pure refreshment.','So fresh, colorful, and inviting.','A lovely collaboration.','The perfect mood for a fresh drink.','Felix brings the sunshine.','A refreshing treat worth trying.','Such a bright brand moment.','Every detail looks delicious.','The energy is absolutely lovely.','A perfect pairing of flavor and charm.','This makes me smile.','Fresh flavors, fresh inspiration.','A campaign full of joy.','Felix makes the brand shine.','Simply refreshing.','A great match from the first look.','So vibrant and full of life.','The drinks look amazing.','Cheers to this collaboration.' ]},
-'Hanbok Wave': {tag:'#Felix_HanbokWave #FelixxMarieClaireKorea',tone:'Korean heritage',lines:[
+'Hanbok Wave': {tag:'#Felix_HanbokWave #Felix_MarieClaireKorea',tone:'Korean heritage',lines:[
 "Felix represents Korean culture on the international stage with remarkable grace.",
 "His presence brings a beautiful new perspective to the timeless elegance of hanbok.",
 "He honors Korean heritage while showing how tradition can speak to the modern world.",
@@ -334,7 +334,93 @@ const bank = {
 "His elegance makes every watch moment feel timeless.",
 "Felix shows how true luxury is found in detail and quality.",
 "He is a remarkable representative of a legendary watchmaking house."
-],ends:['An exceptional meeting of heritage and modernity.','True craftsmanship deserves a presence like Felix.','A timeless expression of excellence.','Luxury in its most thoughtful form.','Felix carries the legacy beautifully.','Precision, artistry, and elegance together.','A remarkable ambassador for fine watchmaking.','Every detail tells a story.','The result is quietly magnificent.','A perfect match for timeless design.','His presence elevates the entire presentation.','An icon representing an icon.','The craftsmanship speaks for itself.','A beautiful celebration of horological art.','This is excellence with character.','Felix makes every detail count.','A truly distinguished partnership.','The elegance is undeniable.','A legacy presented with confidence.','Simply timeless.','A wonderful expression of quality.','Absolutely prestigious.' ]}
+],ends:['An exceptional meeting of heritage and modernity.','True craftsmanship deserves a presence like Felix.','A timeless expression of excellence.','Luxury in its most thoughtful form.','Felix carries the legacy beautifully.','Precision, artistry, and elegance together.','A remarkable ambassador for fine watchmaking.','Every detail tells a story.','The result is quietly magnificent.','A perfect match for timeless design.','His presence elevates the entire presentation.','An icon representing an icon.','The craftsmanship speaks for itself.','A beautiful celebration of horological art.','This is excellence with character.','Felix makes every detail count.','A truly distinguished partnership.','The elegance is undeniable.','A legacy presented with confidence.','Simply timeless.','A wonderful expression of quality.','Absolutely prestigious.' ]},
+
+'Франко-корейские отношения · аудиогид': {tag:'#FelixFranceCoréeAmbHonorifique #필릭스 #Felix #한불140주년_felix와함께 #FelixxLouisVuitton',tone:'France–Korea cultural relations and museum audio guide',openers:[
+"Felix's voice is bringing a special dimension to the France–Korea cultural celebration.",
+"Felix is such a meaningful choice for the English-language audio guide at the MMCA exhibition.",
+"Hearing Felix's voice connected with art and cultural history is truly exciting.",
+"Felix's role as an honorary ambassador makes this museum project even more significant.",
+"What an extraordinary honour for Felix to be part of this France–Korea cultural milestone.",
+"Felix continues to show how music and culture can connect people across borders.",
+"The English-language audio guide will let international visitors experience the exhibition with Felix.",
+"Felix's beautiful voice deserves to be heard in spaces dedicated to art and culture.",
+"It is wonderful to see Felix representing the cultural friendship between France and Korea.",
+"Felix brings his artistry to a project that celebrates 140 years of diplomatic relations.",
+"From songs and rap to a museum audio guide, Felix's voice reaches such different worlds.",
+"Felix's clear diction and expressive delivery are perfect for an engaging audio guide.",
+"This is another remarkable way for Felix to share Korean culture with a global audience.",
+"Felix's participation gives this landmark exhibition an inspiring connection with contemporary music.",
+"A voice loved around the world now welcomes visitors into an important cultural story, thanks to Felix.",
+"Felix is helping make the artistic exchange between Korea and France accessible to more people.",
+"The versatility of Felix's voice makes this collaboration especially meaningful.",
+"Felix's influence reaches far beyond the stage, and this cultural project shows it beautifully.",
+"What a beautiful intersection of Felix's musical talent, Korean heritage, and French art history.",
+"Felix's international presence makes him a wonderful bridge between cultures.",
+"This project lets Felix's voice become part of a memorable museum experience.",
+"Felix brings warmth, artistry, and international reach to this historic cultural occasion."
+],lines:[
+"His voice moves effortlessly between singing, rap, ballads, and spoken narration, showing just how versatile he is.",
+"The warmth, depth, and clarity of his voice can make an audio guide feel personal and engaging.",
+"Felix has a distinctive vocal colour, thoughtful pacing, and clear diction that suit spoken storytelling.",
+"It is wonderful that visitors will be able to hear Felix guide them through Strangers in Paris in English.",
+"His voice can carry emotion in a song and communicate information with equal care and precision.",
+"This opportunity highlights a side of Felix's artistry that deserves to be heard more widely.",
+"From powerful rap verses to delicate ballads and museum narration, Felix keeps revealing new dimensions of his talent.",
+"His international popularity can encourage audiences around the world to discover Korean artists and cultural history.",
+"The exhibition at the National Museum of Modern and Contemporary Art is a meaningful setting for Felix's voice.",
+"Strangers in Paris brings Korean artists and their experiences in France into focus, and Felix helps welcome global visitors to that story.",
+"The exhibition at Deoksugung Palace creates a remarkable meeting point for art, history, and cultural exchange.",
+"Felix's participation celebrates the friendship between France and Korea as the two countries mark 140 years of diplomatic relations.",
+"Being selected as an honorary ambassador for this anniversary is a meaningful recognition of Felix's cultural influence.",
+"Felix shows how an artist can represent Korea internationally through talent, communication, and cultural curiosity.",
+"His voice is already familiar to listeners across the world, and now it can accompany visitors through a major Korean museum exhibition.",
+"A museum audio guide is a thoughtful way to bring Felix's voice into a new artistic and educational context.",
+"The English narration can help international visitors connect with the exhibition and the stories behind the artworks.",
+"Felix's clear pronunciation and expressive tone can make the listening experience both accessible and memorable.",
+"It is inspiring to see a musician contribute to cultural diplomacy in a way that reaches beyond the music industry.",
+"Felix's work as an honorary ambassador gives this anniversary celebration a meaningful contemporary voice.",
+"This collaboration connects popular culture with fine art, showing how cultural influence can take many forms.",
+"The project reflects the growing international reach of Korean culture and the importance of sharing its history.",
+"Felix can make spoken words feel expressive without taking attention away from the artworks and their stories.",
+"His musical experience gives him a special understanding of tone, rhythm, phrasing, and the emotional power of voice.",
+"It is a privilege to see Felix invited into a project that honours the long-standing relationship between two countries.",
+"Louis Vuitton's support for the exhibition adds another France–Korea connection to this remarkable cultural event.",
+"Felix's participation helps draw attention to Korean artists who made their mark in France during the twentieth century.",
+"The exhibition's historical perspective and Felix's contemporary voice create a beautiful dialogue between generations.",
+"His role reminds us that cultural ambassadors can build bridges through language, art, and a shared human experience.",
+"Felix's voice has travelled globally through music, and this audio guide gives it another meaningful destination.",
+"The combination of artistic heritage and a globally recognised Korean performer makes this project especially memorable.",
+"This is a wonderful opportunity for visitors to experience the exhibition through a voice known for its unique character.",
+"Felix's contribution shows that his artistry can serve many purposes, from entertainment to cultural communication.",
+"The project gives international audiences another reason to explore Korean art and the history of cultural exchange with France.",
+"Felix's calm, resonant delivery and careful articulation can bring clarity and atmosphere to the audio experience.",
+"A role like this recognises the reach of Felix's voice and the cultural connections he can help create."
+],ends:[
+"What an honour for Felix and a beautiful moment for cultural diplomacy.",
+"A meaningful project that lets his voice travel even further.",
+"Felix is building bridges through art, language, and music.",
+"So proud to see Felix's talent recognised in such a thoughtful way.",
+"A remarkable milestone for the France–Korea friendship.",
+"His voice belongs in every space where stories deserve to be heard.",
+"This is cultural influence at its most inspiring.",
+"Felix continues to open doors between cultures.",
+"A beautiful tribute to 140 years of connection.",
+"The world deserves to hear more of Felix's remarkable voice.",
+"An unforgettable way to bring music and art together.",
+"His versatility truly knows no boundaries.",
+"A proud moment for Felix and for Korean culture.",
+"What a special contribution to this historic exhibition.",
+"His voice makes the cultural experience feel closer and more human.",
+"A new chapter in Felix's global artistic journey.",
+"This honour reflects the influence he has earned around the world.",
+"Art, history, and Felix's voice make a wonderful combination.",
+"A meaningful invitation for visitors from every corner of the world.",
+"Felix keeps showing that an artist's impact can reach far beyond music.",
+"A beautiful example of culture bringing people together.",
+"So much to celebrate in this France–Korea collaboration."
+]},
+
 };
 
 const brandNames = Object.keys(bank);
@@ -346,13 +432,13 @@ const counter = document.getElementById('counter');
 const toast = document.getElementById('toast');
 let active = brandNames[0], serial = 1, lastComment = '', lastBatch = [];
 const uniquePerBrand = commonOpeners.length * bank[active].lines.length * bank[active].ends.length;
-function totalFor(name){return commonOpeners.length*bank[name].lines.length*bank[name].ends.length}
+function totalFor(name){const openers=bank[name].openers||commonOpeners;return openers.length*bank[name].lines.length*bank[name].ends.length}
 function format(n){return n.toLocaleString('ru-RU')}
 function escapeBrand(s){return s.replaceAll('BRAND', active)}
 function makeComment(name, index){
-  const b=bank[name], a=commonOpeners[index % commonOpeners.length];
-  const x=b.lines[Math.floor(index/commonOpeners.length)%b.lines.length];
-  const y=b.ends[Math.floor(index/(commonOpeners.length*b.lines.length))%b.ends.length];
+  const b=bank[name], openers=b.openers||commonOpeners, a=openers[index % openers.length];
+  const x=b.lines[Math.floor(index/openers.length)%b.lines.length];
+  const y=b.ends[Math.floor(index/(openers.length*b.lines.length))%b.ends.length];
   return `${escapeBrand(a)} ${x} ${y} ${b.tag}`;
 }
 function randomIndex(max){return Math.floor(Math.random()*max)}
